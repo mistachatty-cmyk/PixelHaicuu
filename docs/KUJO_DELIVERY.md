@@ -12,7 +12,7 @@ Seven front-facing, cross-legged looks replace the tiny coded rig when art is av
 
 Pointer movement guides bounded head/eye gaze. Tap switches look, hold invokes om, drag guides the character without scrolling or switching look, and cancel/lost capture clears the interaction. Beat motion combines with gaze; hair and headwear have independent lag. Reduced motion centers the character and freezes decorative world movement. Hidden tabs stop rendering work.
 
-The world retains Claude's cardinal, stars/fireflies, flower planting, catching and grounding features. It adds pull-and-release canopy petals, pettable llama feedback and adaptive ground placement above the HUD, including 320px phones and short landscape. The moving Bible has a separate lightweight foreground canvas so it stays above Kujo and below UI. The footer reads "Powered by Lok Services · Designed by G6 Designs" on one low-opacity line.
+The world retains Claude's cardinal, stars/fireflies, flower planting, catching and grounding features. It adds pull-and-release canopy petals, pettable llama feedback and adaptive ground placement above the HUD, including 320px phones and short landscape. The moving Bible has a separate lightweight foreground canvas so it stays above Kujo and below UI. The footer reads "Powered by Lok Services · Designed by GSIX Designs" on one low-opacity line.
 
 The reader's link goes to the owner-supplied `https://gsix.online/lokbounce`. Reader/music sheets trap keyboard focus and restore it after close. The licensed Press Start 2P font is self-hosted; no external font request is required.
 
